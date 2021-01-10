@@ -29,6 +29,15 @@ We went through the entire returned list, deleted the vertices of the connected 
 
 
 ## Comparison results:
+**Computer** specifications:
+**Processor**= i7 
+**Core**= 4
+**Logical processors**= 8
+**RAM**= 16GB 
+
+
+
+
 ### **G_10_80_0**
 | | networkX | java | Python |
 | -- | -- | -- | -- |
