@@ -1,7 +1,7 @@
 
 # EX3
 
-In the  **first part**  of the task we had to implement `GraphInterface` . `  In the  **second part**  of the task we were implement `GraphAlgoInterface`. and In the ** third part ** of the task we were asked to compare the code we wrote in Python, java and compare with NetworkX in certain algorithms such as: 'shortest_path', ' and 'connected_components'.
+In the **first part** of the task we had to implement **GraphInterface**. In the **second part** of the task we would implement **GraphAlgoInterface**. In the **third part** of the task we were asked to compare the code we wrote in Python, java and compare with NetworkX in certain algorithms such as : **shortest_path** ,**connected_components** and  **connected_component**.
  
 
 
@@ -23,7 +23,7 @@ To find all the connected components, we sent each a vertex from the list of ver
 We went through the entire returned list, deleted the vertices of the connected components from the list of vertices, and added them to the list containing all the connected components.
  We delete the vertices we have already found from the list because we know they are a component alone, there for we saved unnecessary passage over vertices that we know that don't belong to the same component once again.
 
-**For the third part** for the comparison of the functions, we used the graphs attached for us. For each such graph we did the same test in the different languages (Python, java and networkX). And we checked time comparison and presented the results we got in  table and  graph.
+**For the third part** for the comparison of the functions, we used the graphs attached for us. For each such graph we did the same test in the different languages (Python, java and NetworkX). And we checked time comparison and presented the results we got in  table and  graph.
 
 
 
