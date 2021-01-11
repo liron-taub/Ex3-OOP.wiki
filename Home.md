@@ -36,7 +36,7 @@ We went through the entire returned list, deleted the vertices of the connected 
 **RAM**= 16GB 
 
 
-
+### **Notes: The graphs on which the comparison was made are the graphs from the first zip that came up on 6.1 (approved by practitioner Shai)**
 
 ### **G_10_80_0**
 | | networkX | java | Python |
